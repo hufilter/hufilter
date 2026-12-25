@@ -117,6 +117,7 @@ magyarorszagom.hu##.bannerContent
 444.hu##.adaptiveAd[id^="444_cikk_pc_"]
 444.hu##[class*="banner"]
 444.hu##[id*="-banner-"]
+444.hu###ap-top
 5mp.eu###alsobox
 5percblog.hu###text-5
 5percblog.hu###text-6
